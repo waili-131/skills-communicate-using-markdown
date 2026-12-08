@@ -7,3 +7,7 @@
 - [ ] Item 3
 
 ## Review
+
+```js
+var myVar = "Hello, world!";
+```
